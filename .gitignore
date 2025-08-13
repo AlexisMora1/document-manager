@@ -1,0 +1,15 @@
+.venv
+.env
+.venvironment
+.environment
+.pytest_cache
+.ruff_cache
+.vscode
+__pycache__/
+*.ipynb
+app/services/tmp/
+chroma_local/
+chroma_local
+.ipynb
+storage
+*.db
